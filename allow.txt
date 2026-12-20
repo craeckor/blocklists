@@ -287,3 +287,5 @@
 @@||fitgirl-repacks.site^$important
 @@||cdntrf.com^$important
 @@||consent.cookiebot.com^$important
+@@||radicle.garden^$important
+@@||radicle.network^$important
